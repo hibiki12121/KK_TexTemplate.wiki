@@ -1,5 +1,7 @@
 local [~b218が使用]
 1. texliveのインストール
+
+
 https://github.com/HasegawaTetsuo/TeXinstall
 
 上記ページの`導入編`、`基本編`を参照し、インストールしてください。先輩ありがとうございます。
@@ -13,7 +15,9 @@ vscode、またはtexliveのアプリで執筆可能(筆者は使用していな
 
 コンパイルが成功すると、texと同名のauxファイル、dviファイル、logファイルが出力される。
 その中のdviファイルを使用し、以下のコマンドを実行する。
+
 pdf生成: `dvipdfmx xxx.dvi`
+
 任意の名前でpdf生成: `dvipdfmx xxx.dvi -o ccc.pdf`
 
 補足: 従来では`platex` (1章で挙げたURLでも使われている)が、近年ではunicode対応の`uplatex`が推奨されている。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
