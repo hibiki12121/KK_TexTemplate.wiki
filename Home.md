@@ -1,4 +1,4 @@
-local [~b218が使用]
+# local [~b218が使用]
 1. texliveのインストール
 
 
@@ -23,7 +23,7 @@ pdf生成: `dvipdfmx xxx.dvi`
 
 補足: 従来では`platex` (1章で挙げたURLでも使われている)が、近年ではunicode対応の`uplatex`が推奨されている。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
 
-browser [b219が使用]
+# browser [b219が使用]
 1. overleafのアカウント登録
 https://ja.overleaf.com/
 
@@ -37,3 +37,31 @@ https://ja.overleaf.com/
 latexmkrcというファイルを別途作成し、プロジェクト内に配置すること。拡張子は不要。
 メニューからコンパイラを選択し、`LaTex` に変更する。
 以上の設定後、作成文書が映るようになる。
+
+# そのほか
+`main.tex` 内では、ページ設定が2種類あり、下記のものが有効になっている。
+```
+% (すぐ上の行を使わないとき用)
+\makeatletter
+% \setlength{\voffset}{0.5truecm} % old 上余白 (1)
+% \setlength{\oddsidemargin}{7.0truemm} % old 左余白 (3): 25.4mm + 7.0mm = 32.4mm
+\setlength{\oddsidemargin}{4.6truemm} % 左余白: 25.4mm + 4.6mm = 30mm, 13pt
+% \setlength{\evensidemargin}{-5.5truemm} % old 偶数頁左余白 (3): 25.4 - 5.5mm = 19.9mm, jreportなので不要?
+% \setlength{\topmargin}{-1truecm} % old (4)
+\setlength{\topmargin}{-23pt} % -12pt+(-11pt) = -23pt, 8.1mm (4)
+% \setlength{\headsep}{2truecm} % old 上余白 (6)
+\setlength{\headsep}{25pt} % 8.81mm, 12pt+14pt=25pt (6), 上余白30mmになるように設定した
+% \setlength{\textheight}{22truecm} % old (7)
+\setlength{\textheight}{672pt} % 845pt-85pt*2, 237truemm (7), 下余白30mmになるように設定した
+% \setlength{\textwidth}{15truecm} % old (8)
+\setlength{\textwidth}{441pt} % (8) 155truemm, 右余白25mmになるように設定した
+% \setlength{\footskip}{25truemm} % old (11)
+\setlength{\footskip}{30pt} % 10.5pt+19.5pt=30pt, 10.6mm(11), ページ数の位置
+% 1pt = 0.35mm
+\makeatother
+```
+もう一つは
+```
+% \usepackage[top=30truemm,bottom=30truemm,left=30truemm,right=20truemm]{geometry} % 余白設定
+```
+となっており、両方同じ内容(厳密に言うと微妙に異なる)の設定であるが、どちらか不要になったものは消去(コメントアウト)してよい。
