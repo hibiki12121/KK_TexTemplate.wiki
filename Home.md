@@ -10,7 +10,8 @@ https://github.com/HasegawaTetsuo/TeXinstall
 vscode、またはtexliveのアプリで執筆可能(筆者は使用していない)。
 
 3. terminal(コマンドプロンプト)で使用するコマンド
-一通り執筆後、以下のコマンドを該当のファイル(.tex)がある場所で実行する。`-o
+一通り執筆後、以下のコマンドを該当のファイル(.tex)がある場所で実行する。
+
 コンパイル: `uplatex xxx.tex`
 
 コンパイルが成功すると、texと同名のauxファイル、dviファイル、logファイルが出力される。
