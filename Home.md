@@ -1,15 +1,14 @@
 # local [~b218が使用]
-1. texliveのインストール
+## texliveのインストール
 
-
-https://github.com/HasegawaTetsuo/TeXinstall
+[環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)
 
 上記ページの`導入編`、`基本編`を参照し、インストールしてください。先輩ありがとうございます。
 
-2. 執筆環境
+## 執筆環境
 vscode、またはtexliveのアプリで執筆可能(筆者は使用していない)。
 
-3. terminal(コマンドプロンプト)で使用するコマンド
+## terminal(コマンドプロンプト)で使用するコマンド
 一通り執筆後、以下のコマンドを該当のファイル(.tex)がある場所で実行する。
 
 コンパイル: `uplatex xxx.tex`
@@ -21,24 +20,27 @@ pdf生成: `dvipdfmx xxx.dvi`
 
 任意の名前でpdf生成: `dvipdfmx xxx.dvi -o ccc.pdf`
 
-補足: 従来では`platex` (1章で挙げたURLでも使われている)が、近年ではunicode対応の`uplatex`が推奨されている。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
+### 補足
+従来では`platex` (1章で挙げたURLでも使われている)が、近年ではunicode対応の`uplatex`が推奨されている。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
 
 # browser [b219が使用]
-1. overleafのアカウント登録
+## overleafのアカウント登録
+
 https://ja.overleaf.com/
 
-1-1. サブスク
+### サブスク
 * 学生プランで登録すると、自分＋6人（のはず）が閲覧・編集できるようになる。
 * githubと連携してcommit&pushが可能
 * 通信負荷にも耐えられるらしい。
 * **月9ドルです**
 
-2. プロジェクト作成と追加ファイル
+## プロジェクト作成と追加ファイル
 latexmkrcというファイルを別途作成し、プロジェクト内に配置すること。拡張子は不要。
 メニューからコンパイラを選択し、`LaTex` に変更する。
 以上の設定後、作成文書が映るようになる。
 
 # そのほか
+## texページ設定
 `main.tex` 内では、ページ設定が2種類あり、下記のものが有効になっている。
 ```
 % (すぐ上の行を使わないとき用)
@@ -65,3 +67,6 @@ latexmkrcというファイルを別途作成し、プロジェクト内に配�
 % \usepackage[top=30truemm,bottom=30truemm,left=30truemm,right=20truemm]{geometry} % 余白設定
 ```
 となっており、両方同じ内容(厳密に言うと微妙に異なる)の設定であるが、どちらか不要になったものは消去(コメントアウト)してよい。
+
+## tex内のコマンド
+[環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)内でも何個か紹介されているが、ここでもいくつか触れる。google, chatGPTに聞くのもあり。
