@@ -21,7 +21,7 @@ pdf生成: `dvipdfmx xxx.dvi`
 任意の名前でpdf生成: `dvipdfmx xxx.dvi -o ccc.pdf`
 
 ### 補足
-従来では`platex` ([環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)でも使われている)が、近年ではunicode対応の`uplatex`が推奨されている。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
+従来では`platex` ([環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)でも使われている)が、近年ではunicode対応の`uplatex`が推奨されている(要出典)。コンパイル時にエラーが発生した場合はもう片割れのコマンドを使用してほしい。
 
 # browser [b219が使用]
 ## overleafのアカウント登録
