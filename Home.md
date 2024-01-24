@@ -70,3 +70,54 @@ latexmkrcというファイルを別途作成し、プロジェクト内に配�
 
 ## tex内のコマンド
 [環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)内でも何個か紹介されているが、ここでもいくつか触れる。google, chatGPTに聞くのもあり。
+
+* \chapter, \section, \subsection
+
+章，節を書くときに使う．番号は自動でつく．
+```
+\chapter{序章} % 第1章 序章
+\section{背景} % 1.1 背景
+\subsection{} % 1.1.1 
+```
+`\chapter*{}と書くと，章番号が付かない．この方法は参考文献のページでは使えない可能性があるため注意.
+
+* \label \ref
+
+相互参照．文書の章や図にlabelコマンド付けると，その図の番号，章の番号を自動で入力してくれる．
+
+以下のサンプルは図を配置するとき
+```
+図\ref{hogehoge}に，今日の晩御飯の献立の図を示す． % (コンパイル時，図の個数に応じて) 「図1.1に，......」と表示される．
+
+\begin{figure}[H]
+	\centering % 中央に配置
+ 	\includegraphics[width=150mm]{image/hogehoge.png} % 挿入する図のファイル
+        \caption{図のタイトル}
+	\label{hogehoge} % これがラベル
+\end{table}
+
+```
+
+## ファイルを分けて原稿を書く
+main.tex内に直書きすることもできるが，\input を使うことで，個別に原稿を書いて，コンパイル時に結合するという方法もある．
+
+```
+\begin{document}
+
+\pagenumbering{roman}
+\title{}
+\author{}
+\date{\today}
+\maketitle
+
+\tableofcontents
+\thispagestyle{empty}
+
+\input{chapter/chapter1} % 第1章のtexファイル
+\input{chapter/chapter2}
+\input{chapter/chapter3}
+
+\end{document}
+```
+
+表についても，この方式で個別のファイルで作ることができる．
