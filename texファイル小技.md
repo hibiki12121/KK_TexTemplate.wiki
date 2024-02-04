@@ -53,7 +53,7 @@
  	\includegraphics[width=150mm]{image/hogehoge.png} % 挿入する図のファイル
         \caption{図のタイトル}
 	\label{hogehoge} % これがラベル
-\end{table}
+\end{figure}
 
 ```
 
