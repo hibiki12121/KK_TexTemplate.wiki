@@ -141,8 +141,8 @@ table caption では表のタイトル、labelでは、相互参照につかう�
 \renewcommand{\bibname}{参考文献} % これがないと，タイトルが「関連図書」になる
 \begin{thebibliography}{99999}
 
-\bibitem{checker}
-話しことばチェッカーの開発と実証評価， 教育システム情報学会 vol.34 p.99-p.104， 山下由美子，長谷川哲生，山川広人，小松川浩，2020
+\bibitem{name}
+論文名， 収録冊子， 筆者，年数
 
 \bibitem{chatgpt}
 ChatGPTブラウザ版，OpenAI，\url{https://chat.openai.com/}
