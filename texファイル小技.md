@@ -86,16 +86,25 @@
     \centering % 中央に配置させる
     \includegraphics[width=90mm]{hogehoge.png}
     \caption{話しことばチェッカーの話しことば検出画面}
-    \label{checkerss-result}
+    \label{label}
 \end{figure}
 ```
 コンパイル後、該当の位置に画像が表示される。`width`の値は適宜変更して使うこと。横向きにして配置するときは、`angle=90`も追加すること。
 
 ## 表を挿入する
 
+下記サイトで表を作ることができる。
+
 https://www.tablesgenerator.com/latex_tables#
 
+上記サイトの設定では以下の設定をすること
 
+* Compress whitespace にチェックをいれる
+* プルダウンから
+    * Caption above にチェックをいれる
+    * Center table  holizontally にチェックをいれる
+
+table caption では表のタイトル、labelでは、相互参照につかう名前を設定できる。
 
 # texとファイル構造(overleaf)
 
