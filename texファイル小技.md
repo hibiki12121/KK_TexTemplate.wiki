@@ -49,17 +49,57 @@
 図\ref{hogehoge}に，今日の晩御飯の献立の図を示す． % (コンパイル時，図の個数に応じて) 「図1.1に，......」と表示される．
 
 \begin{figure}[H]
-	\centering % 中央に配置
- 	\includegraphics[width=150mm]{image/hogehoge.png} % 挿入する図のファイル
-        \caption{図のタイトル}
-	\label{hogehoge} % これがラベル
+    \centering % 中央に配置
+    \includegraphics[width=150mm]{hogehoge.png} % 挿入する図のファイル
+    \caption{図のタイトル}
+    \label{hogehoge} % これがラベル
 \end{figure}
 
 ```
+# 画像や表を挿入する
+
+## 注意点
+`main_example.tex`内の以下のpackageを使用する。以下の記述は消さないようにすること。
+```
+\usepackage{plautopatch}
+\usepackage[dvipdfmx]{graphicx, xcolor, pict2e} % geometory: 余白設定 graphicx: 画像挿入 xcolor: 文字の色付け pict2e: 図が描ける
+\usepackage{here} % 図の配置を指定できる
+\usepackage{float} % here と同じらしい
+\usepackage{longtable} % 表
+\usepackage{colortbl} % 表に色を付ける
+\usepackage{tabularx} % 表組みの設定
+\usepackage{enumerate} % 番号付き箇条書き
+\usepackage{lscape} % 図表回転
+\usepackage{multirow} % 表のセルに連続して同じ値を書くときにまとめて書ける(行)
+\usepackage{diagbox} % 表ヘッダ作成
+\usepackage{multicol} % 表のセルに連続して同じ値を書くときにまとめて書ける(列)
+\usepackage{wrapfig} % 図と文章を並べて書ける
+\usepackage{hhline}
+```
+## 画像を挿入する
+ローカル、overleaf同様、論文に挿入したい画像ファイルを用意する。
+
+画像を挿入したい箇所で、以下のコードを書く。
+
+```
+\begin{figure}[H]
+    \centering % 中央に配置させる
+    \includegraphics[width=90mm]{hogehoge.png}
+    \caption{話しことばチェッカーの話しことば検出画面}
+    \label{checkerss-result}
+\end{figure}
+```
+コンパイル後、該当の位置に画像が表示される。`width`の値は適宜変更して使うこと。横向きにして配置するときは、`angle=90`も追加すること。
+
+## 表を挿入する
+
+https://www.tablesgenerator.com/latex_tables#
+
+
 
 # texとファイル構造(overleaf)
 
-main.texファイル内の`\begin{document} ~ \end{document}`内に書かれたものが出力される．
+main.texファイル内の`\begin{document} ~ \end{document}`内に書かれたものが文書として出力される．
 `\input`は，別のtexファイルの内容を挿入するコマンドであり，挿入したいファイルパスを指定すれば，そのtexファイルを挿入することができる．
 
 overleaf内のファイル構造が以下の通りになっているとする．
@@ -90,6 +130,7 @@ overleaf内のファイル構造が以下の通りになっているとする．
 \tableofcontents
 \thispagestyle{empty}
 
+% 以下本文
 \input{chapter/chapter1} % 第1章のtexファイル
 \input{chapter/chapter2}
 \input{chapter/chapter3}
@@ -105,8 +146,6 @@ overleaf内のファイル構造が以下の通りになっているとする．
 \input{table/table-matrics}
 
 表のファイルは，専用のフォルダを作成すると煩雑になりにくく，管理が楽になることがわかる．
-
-
 ```
 ```
 % matrics.tex
@@ -120,9 +159,7 @@ overleaf内のファイル構造が以下の通りになっているとする．
 \end{tabular}
 \end{table}
 ```
-`\input`とファイル構造の整理を意識すると，画像や表を含めて原稿の管理が非常に簡単になる．
-
-ただし，画像の挿入では`\input`は使えない（多分）ため，注意すること．
+`\input`とファイル構造の整理を意識すると，画像や表を含めて原稿の管理が非常に簡単になる．ただし，画像の挿入では`\input`は使えない（多分）ため，注意すること．
 
 # usepackage
 
