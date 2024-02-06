@@ -194,7 +194,7 @@ ChatGPTブラウザ版，OpenAI，\url{https://chat.openai.com/}
 ```
 # 数式を書く
 
-texの本来の役割であり、きれいな数式を表示できる。
+texの本来の役割であり、きれいな数式を表示できる。mac使いの人はpagesというappで書かされているので、mac使いに聞くのもアリ。
 
 ```
 \begin{equation}
