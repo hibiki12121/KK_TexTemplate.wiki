@@ -27,7 +27,7 @@
 となっており、両方同じ内容(厳密に言うと微妙に異なる)の設定であるが、どちらか不要になったものは消去(コメントアウト)してよい。
 
 # 章と節・相互参照
-[環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)内でも何個か紹介されているが、ここでもいくつか触れる。google, chatGPTに聞くのもあり。
+[環境構築手順書](https://github.com/HasegawaTetsuo/TeXinstall)内でも何個か紹介されているが、ここでもいくつか触れる。googleに聞くのもありではあるが、その際は自己責任で......
 
 ## \chapter, \section, \subsection
 
@@ -234,6 +234,8 @@ x^{n-1} % xの右上に小さいn+1が付いて表示される
 \end{equation}
 ``` 
 
+`\begin{equation}~\end{equation}`で作成した式は、式番号が付与される。これは表の番号や図の番号と同じ扱いであり、`\label{}`-`\ref{}`が使える。
+
 ## 数式内で改行する
 数式環境に`\begin{split}~\end{split}`を重ねる。
 
@@ -257,8 +259,6 @@ x^{n-1} % xの右上に小さいn+1が付いて表示される
   \end{split}
 \end{equation}
 ```
-
-`\begin{equation}~\end{equation}`で作成した式は、式番号が付与される。これは表の番号や図の番号と同じ扱いであり、`\label{}`-`\ref{}`が使える。
 
 ## 文中で数式を使う
 `$ ~ $`の範囲内に入力した文字を数式として表示する。書き方は上記と一緒。
