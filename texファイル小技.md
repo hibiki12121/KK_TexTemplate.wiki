@@ -149,7 +149,7 @@ ChatGPTブラウザ版，OpenAI，\url{https://chat.openai.com/}
 
 \end{thebibliography}
 ```
-冒頭2~3行はtexの仕様上付けられているため、消さないこと。
+冒頭1~3行はtexの仕様上付けられているため、消さないこと。
 
 * `\addcontentsline{1}{2}{3}`: 目次に追加できる。`1`では`toc (TableOfContentsの略)`を書く。これで目次に追加される。`2`では`chapter`と書くことで章と同じインデントで追加される。`3`では追加する際のタイトルを書いている。
 
