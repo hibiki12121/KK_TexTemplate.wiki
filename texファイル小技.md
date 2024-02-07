@@ -333,3 +333,8 @@ overleaf内のファイル構造が以下の通りになっているとする．
 
 javaやpythonの`import`と同じ．使える文字やコマンドが増えたり，書きたい書式が実現できるなどいろいろある．
 基本的にサンプル(`main_sample.tex`)に書かれているものは必要なものと考えてよい(おそらく無くてもいいものもある)．
+
+# 参考リンク
+
+http://www.yamamo10.jp/yamamoto/comp/latex/index.html
+https://texwiki.texjp.org/
