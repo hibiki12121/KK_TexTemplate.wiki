@@ -348,6 +348,8 @@ http://www.yamamo10.jp/yamamoto/comp/latex/index.html
 
 https://texwiki.texjp.org/
 
+https://gist.github.com/Yarakashi-Kikohshi/986bb23547866e32c8916b81099a470a
+
 <!-- 
 公開が遅れたので，実用できるのはb221以降かと
 あと改良すべきところが残ってると思うのでそこは後世の代がよろしくやってくれることを信じてます
